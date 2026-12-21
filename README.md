@@ -58,9 +58,9 @@ AI数据库体系不区分目标模型,但凡模型凡需要的数据都会在AI
 ## 1.4 引入ZDB2体系
 
 首先,明确ZDB2的未来使用路线:大数据底层地基
-	
+
 其次,明确大数据问题solve:数据库引擎必须遵守计算机机理,数据库应用场景永远不确定,数据库不会是一套体系解决一切数据问题,ZDB2认为:解决数据库问题就要自己设计数据库引擎,在所有的项目中都要使用独特自主设计的数据库引擎.
-	
+
 **ZDB2体系的技术路线推进回顾**
 
 1. 给出ZDB2底层空间表支持系统:解决数据块的增删存改问题
@@ -100,15 +100,15 @@ pas圈子有许多以设计模式为工作路线的程序员,他们为广大入�
 ## 1.4 引入并优化计算机图形学体系
 
 DrawEngine简称DE,定位是轻量+标准化,它需要渲染输出接口.位于前端用户层.
-	
+
 图形API标准源自Khronos,软硬厂商也会有自己的规范,这些规范,大都反应在像素排列,像素优化,api优化这些机制上.
-	
+
 同时图形api也有许多标准,metal,opengl,gles,vulkan,d3d,这就造成了一种局面:渲染器要兼容各种平台和api,需要大量接口,并且这些接口升级更新非常快,这让渲染引擎的开发和维护变得不容易了.DE在设计定位直接避开了前面的标准接口和平台化,做中间件:渲染api差异大没事,渲染器能在目标平台把至少一种api体系支持到位那就没问题.
 
 FMX的底层是一种渲染器,对于多平台api支持程度,其实做的是可以的,用来设计游戏,VR都是没问题的.DE是把FMX当成输出接口来用,但不会局限于FMX.DE不是渲染器定位.
 
 DrawEngine的应用并不是直接让程序写完流程,因为渲染需要数据来源,例如,视频,图片,各种可视线框,大多时候,这要工具链,后台,内容生产这类体系来支撑.纯代码路线无法驾驭.
-	
+
 另一方面,DE有一定计算机图形学的全局视野.它走了自己路线.
 
 在1.4更新中,DrawEngine的渲染调度能力被大幅优化.
@@ -151,14 +151,12 @@ DrawEngine的应用并不是直接让程序写完流程,因为渲染需要数据
 
 # delphi编译结果(编译测试版本XE10.4.2与XE11.3)
 
-| 架构   | AI-Demo | tools | Net-tools | Net-Advance-Demo | Net-C4-Demo | Net-demo |
-| ------- | :------: | :------: | :------: | :------: | :------: | :------: |
-| x86  | Passed | Passed | Passed | Passed | Passed | Passed |
-| x64  | Passed | Passed | Passed | Passed | Passed | Passed |
-| MKL64  | Passed | Passed | Passed | Passed | Passed | Passed |
-| CUDA10  | Passed | Passed | Passed | Passed | Passed | Passed |
-| CUDA11  | Passed | Passed | Passed | Passed | Passed | Passed |
-| CUDA12  | Passed | Passed | Passed | Passed | Passed | Passed |
+- **x86** — AI-Demo、tools、Net-tools、Net-Advance-Demo、Net-C4-Demo、Net-demo 全部 Passed
+- **x64** — AI-Demo、tools、Net-tools、Net-Advance-Demo、Net-C4-Demo、Net-demo 全部 Passed
+- **MKL64** — AI-Demo、tools、Net-tools、Net-Advance-Demo、Net-C4-Demo、Net-demo 全部 Passed
+- **CUDA10** — AI-Demo、tools、Net-tools、Net-Advance-Demo、Net-C4-Demo、Net-demo 全部 Passed
+- **CUDA11** — AI-Demo、tools、Net-tools、Net-Advance-Demo、Net-C4-Demo、Net-demo 全部 Passed
+- **CUDA12** — AI-Demo、tools、Net-tools、Net-Advance-Demo、Net-C4-Demo、Net-demo 全部 Passed
 
 # fpc编译结果
 
