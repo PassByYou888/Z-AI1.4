@@ -11,6 +11,7 @@ object DTC40_Log_AdminToolForm: TDTC40_Log_AdminToolForm
   Constraints.MinWidth = 950
   Font.Color = clWindowText
   Font.Height = -11
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Tahoma'
   Menu = MainMenu_
   OnClose = FormClose
@@ -351,6 +352,7 @@ object DTC40_Log_AdminToolForm: TDTC40_Log_AdminToolForm
         Font.CharSet = ANSI_CHARSET
         Font.Color = clWindowText
         Font.Height = -13
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Consolas'
         ParentColor = True
         ParentFont = False

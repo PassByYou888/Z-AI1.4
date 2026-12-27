@@ -9,6 +9,7 @@ object NewAliasForm: TNewAliasForm
   Color = clBtnFace
   Font.Color = clWindowText
   Font.Height = -11
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Tahoma'
   KeyPreview = True
   OnClose = FormClose

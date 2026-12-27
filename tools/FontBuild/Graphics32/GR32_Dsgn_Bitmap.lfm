@@ -14,6 +14,7 @@ object PictureEditorForm: TPictureEditorForm
   Constraints.MinHeight = 200
   Constraints.MinWidth = 310
   Font.Height = -11
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Tahoma'
   Position = poScreenCenter
   LCLVersion = '0.9.31'
@@ -176,6 +177,7 @@ object PictureEditorForm: TPictureEditorForm
     BevelOuter = bvNone
     Color = clInfoBk
     Font.Height = -8
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Small Fonts'
     ParentColor = False
     ParentFont = False

@@ -9,6 +9,7 @@ object DTC40_Alias_AdminToolForm: TDTC40_Alias_AdminToolForm
   Color = clBtnFace
   Font.Color = clWindowText
   Font.Height = -11
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Tahoma'
   OnClose = FormClose
   Position = poDesktopCenter

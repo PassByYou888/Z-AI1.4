@@ -12,6 +12,7 @@ object DTC40_Var_AdminToolNewNMForm: TDTC40_Var_AdminToolNewNMForm
   Color = clBtnFace
   Font.Color = clWindowText
   Font.Height = -11
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Tahoma'
   OnClose = FormClose
   PopupMode = pmExplicit
@@ -43,6 +44,7 @@ object DTC40_Var_AdminToolNewNMForm: TDTC40_Var_AdminToolNewNMForm
     Font.CharSet = ANSI_CHARSET
     Font.Color = clWindowText
     Font.Height = -12
+    Font.Quality = fqCleartypeNatural
     Font.Name = 'Consolas'
     Lines.Strings = (
       '// current Number Module example: Set(Key,Value)'

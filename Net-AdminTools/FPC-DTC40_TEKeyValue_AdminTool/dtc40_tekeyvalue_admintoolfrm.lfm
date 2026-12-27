@@ -9,6 +9,7 @@ object DTC40_TEKeyValue_AdminTool_Form: TDTC40_TEKeyValue_AdminTool_Form
   Color = clBtnFace
   Font.Color = clWindowText
   Font.Height = -11
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Tahoma'
   OnClose = FormClose
   object _B_Splitter: TSplitter
@@ -270,6 +271,7 @@ object DTC40_TEKeyValue_AdminTool_Form: TDTC40_TEKeyValue_AdminTool_Form
         Font.CharSet = ANSI_CHARSET
         Font.Color = clWindowText
         Font.Height = -13
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Consolas'
         ParentColor = True
         ParentFont = False

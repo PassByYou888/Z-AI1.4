@@ -11,6 +11,7 @@ object DTC40_Var_AdminToolForm: TDTC40_Var_AdminToolForm
   Constraints.MinWidth = 950
   Font.Color = clWindowText
   Font.Height = -11
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Tahoma'
   Menu = MainMenu_
   OnClose = FormClose

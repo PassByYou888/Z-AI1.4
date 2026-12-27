@@ -12,6 +12,7 @@ object C40AppTempletForm: TC40AppTempletForm
   Constraints.MinWidth = 700
   Font.Color = clWindowText
   Font.Height = -11
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Tahoma'
   OnClose = FormClose
   Position = poScreenCenter
